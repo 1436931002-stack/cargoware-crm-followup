@@ -650,7 +650,7 @@ function renderHistoryTable() {
 // Navigation
 // ==========================================
 function goBackToList() {
-  window.location.href = 'crm-customer-list.html';
+  window.location.href = 'index.html';
 }
 
 // ==========================================

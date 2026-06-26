@@ -1,0 +1,826 @@
+W a l l T e c h C o . L t d .
+Reinventing Global Logistics
+Software and Service
+by Cloud
+Simplify Global Logistic
+W a l l T e c h C o . L t d .
+s
+Contents
+01.Company Introduction 02.Introduction to CargoWare
+03. Value to Customers 04. CargoWare Ecosystem
+01
+C H A P T E R
+Company
+Introduction
+Simplify Global Logistics
+WallTech, founded in 2011, is an inductry leading SaaS platform development
+and software service provider for cross-border logistics and supply chain
+management. WallTech focus on the cloud-based software service for international
+freight forwarders and cross-border eCommerce logistics service providers. We are
+committed to the application of SaaS technology in the industry and strives to
+become the most trustworthy platform in China. We tightly integrate cutting-edge
+technology with rich experiences in cross- border logistics industry to facilitate the
+digital transformation and upgrading of traditional Chinese international Logistics
+companies effectively improving their business operation efficiency and minimizing
+their operation costs. After almost a decade of development, WallTech has built a
+cloud service product matrix based on two platforms, Cargoware for international
+freight forwarding service and eTower for cross- border eCommerce logistics
+collaboration service.
+1.1 WallTech
+Stable Developmen
+13 Years
+t
+2 Major
+Core Products
+120+
+Industry Elites
+20+
+Industry Award
+100,000+
+Professional Users
+59+
+Customers across the
+countries
+1.2 WallTech
+Deeply cultivating
+international
+logistics
+informatization
+for 12 years
+A service ecosystem
+for nearly 2,000
+international logistics
+upstream and
+downstream
+enterprises
+1.3 WallTech for the Industry
+Technology Management
+WallTech's core lies in
+experienced technology
+Experienced technical and
+project management team
+WallTech's development is based
+on advanced management
+The R&D team accounts for more than 70%
+(nearly 130 people) of the company
+1.4 WallTech of Technology
+1.5 WallTech Two Major Products
+CargoWare eTower
+General Trade
+Logistics
+Cross-border
+E-commerce Logistics
+02
+C H A P T E R
+Introduction to
+CargoWare
+Simplify Global Logistics
+It was launched in 2013, providing one-stop SaaS service for marketing,
+operation, cargo tracking and data analysis. By the end of 2020,
+CargoWare has signed up nearly 2,000 forwarding companies with
+20,000+ users, an d t h e m o n t h l y o r d er v o l u m e h as ex c eed ed
+100,000+ o r d er s i n 2020, with well-known customers such as:
+BusYuexin, Guangzhou Zhuozhi, Greenford, ANJI-CEVA, YUSEN,
+Liyuan Logistics, Guangzhou Bangtai, Sigma, JiYida, UBI and
+Chunhong. The focus of this year's platform is t o st ar t t he
+transformation from a cloud service tool to an ecology, to improve the
+composition of freight forwarder customers in the platform on the one
+hand, and to open up mutual business connections for our customers,
+so as to empower our freight forwarders in a diversified way.
+2.1 CargoWare International Freight Forwarding Cloud Service Platform
+2020 Top10 global freight forwarders by cargo volume
+Rank Company Headquarters Box volume
+1 Dexun Switzerland Switzerland 4,861,000
+2 Sinotrans Ltd China China 3,740,000
+3 DHL Supply Chain Germany Germany 3,207,000
+4 DB Schenker USA Germany 2,260,000
+5 DSV AirSea Ltd. Denmark 1,907,126
+6 Kerry Logistics Hong Kong 1,325,000
+7 Washington International Trade United States 1,125,137
+8 Robinson Global Logistics United States 1,000,000
+9 Hellmann Worldwide Logistics Germany 955,800
+10 Fr. Meyer's Sohn Germany 850,000
+2,144,236 TEU
+WallTech is based on a mainstream cloud service platform, and as the only high-level technology partner of
+Amazon in China's international logistics, users in various countries and regions can enjoy the speed of local
+services and worldwide data synchronization and interconnection.
+2.2 Cloud deployments to support global applications
+Weekly upgrade
+As the industry SaaS leader, if you choose SaaS, the system will be
+updated every week to meet the latest application requirements.
+Group organizational support
+Support centralized customer/partner/meta-data management and cross-
+booking/delegating of operations btw group branches.
+Smart and efficient
+· Data driven, intelligent SOP further reduce the dependency on human
+experiences, system will autonomously notify, warn and/or remind users in time.
+· Tools like automatic reconciliation will remove the needs of tedious and
+inefficient human operations.
+Mass Usage, global access
+At present, nearly 2000 freight forwarders and about 50,000+ professionals are
+using it globally, with diversified freight forwarders coverage. Serviced for more than
+1% of China Global logistics volume in 2022 .
+On-demand Billing Quick set-up
+Pay-as-you-use
+2.3 CargoWare Product Features
+OCR for shipper's letter of instruction and
+various types of shipping documents
+Auto OCR recognition of shipper's letter of instruction and various types
+of shipping documents dramatically improves operation efficiency and
+reduce error rate
+Data Service
+Integration of various real time data, such as Port, Vessel, Truck, and
+Customs etc.
+TIANYANCHA
+CargoWare connects with TIANYANCHA, a live business database for user to check partner's
+credit related info with ease.
+OMS
+The order management module facilitates SCM supply chain
+service application
+SOP push
+push SOP status by Mail and SMS automatically
+Credit Control
+Automatically judge whether it belongs to the blacklist, restrict the placing of orders and
+other operations on blacklist partners, and issue warning in advance
+CargoB2B&IM
+mplete e-Commerce solution for freight forwarding business
+and it is mobile ready
+CRM WeChat applet
+Handy set of CRM mobile applications friendly to
+freight forwarding business
+Intelligent customer service
+Udesk online intelligent customer service and work order
+system online
+Freight rate sharing and subscription
+Easy to operate, open and transparent Automatic Cargo Export
+Automatic Cargo Export to import Operation
+Reduce repeated entry of import and export business information
+Data tracking visualization
+End to end complete tracking, real-time update
+Domestic Truck GPS positioning
+Real-time query of truck location
+One Click Insurance
+Covering several top insurance companies, including Ping An, PICC, Tai Bao, and Asia Pacific, with
+low prices and many choices
+Automatic Reconciliation
+The supplier's bill is directly imported into the system, and the system
+automatically checks the amount
+Batch expense import
+Ability to import monthly closing statements and automatically match them to
+corresponding job numbers in the system
+Invoicing system docking
+Aisino Piovan invoicing system/tax bureau docking, automatic
+invoicing in the system
+CargoWare
+System
+Value Add Services
+Access to value-added services such as VGM, pre- allocation, customs declaration
+and insurance
+2.4 Function highlights
+Intelligent Online Customer Service
+The intelligent customer service robot provides 24-hour
+online service to WallTech customers, which was the first
+in the industry to introduce a customer service robot.
+2.5 Integration of automation/intelligent technologies
+Dummy Title
+Open Data Center
+Data middleware services ensure the
+interconnection of data within the
+system and convenient interfaces with
+upstream and downstream applications
+and external data sources.
+Intelligent SOP Engine
+CargoWare migrates from the traditional ERP
+people-to-people model to a data-based people-to-
+people model, enabling personalized operation
+panels for thousands of people.
+Intelligent OCR recognition of checklists
+Integrated OCR recognition that aids in the rapid entry of customer entrustment
+for other documents recognition function is also being expanded.
+RPA Robot Automation
+Actively integrating RPA technology, using robots
+to replace humans in simple manual operations,
+and improving efficiency.
+CargoInsight BI
+CargoInsight Service supports the
+analysis and report generation of
+massive business data for CargoWare
+platform customers, and supports basic
+BI and self-service analysis.
+Third-party Client
+Http Get/Post
+APIGateway
+Zuul
+CargoWare
+Vueaxios
+EDI Center
+Freemark
+Report Center
+JS.Report
+B2B
+Vueaxios
+2.6 Technology Framework
+Third-party
+Services
+External Business Services
+RESTful API
+Internal Business Services
+RESTful API
+Public Data Services
+RESTful API
+Aggregated Services
+RESTful API
+Basic Framework
+SPringbootMybatisLogback
+Cache
+Redis
+Search Engine
+Elasticsearch
+Message
+RabbitMQ
+Database
+MySQL
+Data
+Warehouse
+MySQL
+Offline Data Analysis
+Hadoop/Spark
+Business Data
+Monitoring
+System Data
+monitoring
+Flow
+Monitoring
+Performance
+Acquisition
+Fault
+Monitoring
+Log analysis
+Configuration Center
+SpringCloud Config
+Registration
+SpringCloud Eurka
+Service Fault
+ToleranceSpringCloud Hystrix
+Communication
+Smtp/Ftp/Http/SMS
+Document
+HDFS
+Logging (Analysis) Services
+Ali LogService
+Task Scheduling
+Quarz
+Certification Center
+JWTAuth
+Internet
+Business Partners
+Over 1,000+ companies can seamlessly share shipping
+rates, quotes, commissions, reconciliations, and customer
+service between each other's systems
+Shipping
+Company Booking
+More than 60+ shipping companies and booking channels to
+achieve direct paperless EDI booking with one key system
+Finance
+System Integration
+Currently integrated with 30+ financial system
+(ERP) versions for system functionality
+Anti-terrorism
+EDI declaration
+Realize the integration of electronic filing of AMS,
+ENS, AFR, ACI, ISF, etc. through mainstream
+platform channels
+Invoicing System
+100% integration with China's official invoicing system
+Logistics Integration
+To realize the data interconnection of CFS warehouse,
+customs clearance and transportation business for most of the
+major ports, and continue to expand
+Logistics Financial
+Able to provide logistics insurance services directly to
+customers through the system, and continue to expand
+
+2.7 Three-Layer Visual Business Insight
+Every system user can easily see their ongoing tasks and
+quickly access each individual transaction from their
+logged-in system homepage.
+Business
+Operations
+Level
+Business
+Management
+Level
+Regardless of the location of organizational members, they can access and manage
+business and related management work on an organizational basis from the perspective
+of business types/departments. Ample data and reporting tools are provided to support
+these tasks.
+Management
+Level
+Providing real-time data and multi-dimensional, multi-level
+visualizations of various scheduled and real-time data to meet
+the needs of business managers for a comprehensive view. This
+includes the provision of CargoInsight BI, which offers
+management-level perspectives.
+2.8 CargoWare Proactive Operations Management (SOP Model)
+Through SOP (Standard Operating
+Procedure) dashboard, real-time automatic
+reconciliation of abnormal transactions
+within account permissions can be
+monitored. This includes comprehensive
+alerts and notifications such as message
+prompts, warning indicators, emails, and
+SMS notifications.
+Multimode warning
+mode
+From the beginning of the system login,
+you can clearly understand the various
+business situations of individuals,
+departments, and even the whole
+company, which are multi-dimensionally
+and intuitively displayed through SOP
+dashboard.
+Proactive Business
+Management
+Enhancement of good interaction mechanism
+of the system, easy access in summary data >
+detailed list > specific data, so that system
+users can efficiently interact with human-
+machine (system).
+Flexible human-machine
+interaction
+Combined with Cargoware's SOP
+function, the dashboard can show the
+company's own individual business
+processes and establish its own unique
+service advantages.
+Personalized
+Business Workflow
+In international logistics, business progress often
+relies on the execution of third-party services that
+are spread across the world. The SOP
+dashboard can comprehensively integrate third-
+party data through Cargoware to achieve overall
+control of business operations.
+Integration of external
+data sources
+00. Each business can be managed from the potential status
+01. The department head can understand the process from the system and give guidance
+02. Create the basic data of the customer order and enter the operation stage
+03. After completing the internal confirmation of the customer's order, the online order matching mode can be used
+04. Customer modifications during the order matching process are automatically brought into the system and the operation is notified
+05. Any modifications and documents during the whole business process are recorded and versioned for management
+06. internal business collaboration, you can apply Cargo IM communication
+07. Realize cross-delegation collaboration mode between different internal companies
+08. Automated division of labor settings to achieve cross-functional business collaboration
+11. use SOP to automatically push business progress visualization information to customers, internal associated users, etc.
+12. support the establishment of CargoB2B and other customer service Portal, to meet the needs of self-service customers
+STEP 2
+Customer Online Order Matching
+STEP 1
+Establishment of business
+foundational data.
+STEP 3
+Business internal IM
+communication, etc.
+STEP 4
+Business Online Review
+STEP 5
+Automatic push of business
+processes
+09. Built-in BPM process tools to perform audit operations according to logistics operation specifications
+10. Built-in automated audit tools, such as profit audit, credit control
+2.9 Convenient communication and collaboration of business processes
+Internationl
+logistics
+business
+collaboration
+chain
+2.10 Mobile Application Support
+Considering the characteristics of
+industry applications, CargoWare
+implements the corresponding mobile
+client development for the needs of
+mobile application scenarios:
+ Quotation Management
+ Freight Inquiry
+ Waybill Inquiry
+ Logistics Visualization
+ Mobile Reports
+ Business Inquiry
+ Customer CRM
+ ......
+Inquiry Order taking Operation Settlement
+E-commerce
+independent
+site mode
+Traditional
+Model
+CargoWare B2B CargoWare
+CargoWare
+QQ, WeChat and other
+chat tools
+ Combined with CargoWare business system
+ Extending to the customer side and enriching the service to the customer
+ Improves order taking efficiency and enhances customer experience
+2.11 CargoWare and CargoWareB2B
+The
+changes
+brought
+by online
+operation
+Effect display
+Logo and other brand elements are customized according to requirements
+2.11 CargoWare and CargoWareB2B
+2.12 CargoWare and BI Big Data Analytics
+ Report is fully customizable
+ Real-time data synchronization
+ Big data ready (ETL)
+ No interference with operation
+03
+C H A P T E R
+Value to
+Customers
+Simplify Global Logistics
+Business and financial integration
+Collaborative support for multi-site
+settlement with the single ticket
+settlement center mode
+Both domestic and international financial settlement modes
+are compatible, including multiple currencies, multiple
+account sets, and multiple exchange rates
+Financial
+settlement
+1. Achieving a close integration between financial accounting and
+business management, sharing and integrating data, eliminating
+problems such as information silos and duplicate data entry, and
+improving the accuracy and reliability of data.
+2. Achieving unified management of internal controls, avoiding duplicate
+establishment of control mechanisms, and improving the enterprise's
+credit control management capabilities.
+Managing cross-border finance is more convenient and supports multiple financial settlement modes, enabling enterprises to better manage risks and ensure the accuracy
+of financial statements, adapt to different regional financial settlement modes, and provide flexible support through a system that supports multiple financial settlement
+modes to meet global business needs.
+1. Collaborative processing of orders from different branches has
+been achieved, saving settlement and operational costs between
+sites, reducing the management difficulty and operational pressure
+of the enterprise.
+2. By optimizing resource allocation and automating processes,
+waste and loss of resources can be avoided or reduced, reducing
+the cost of the enterprise.
+3.1 Internally: Enhancement of financial management and efficiency
+GOOD
+TO
+GREAT
+By integrating with mainstream multi-business tracking websites,
+data tracking can be visualized to understand the transportation
+status, arrival status, abnormal conditions and other information
+of goods in the logistics process, as well as track and analyze
+customer needs, market trends, and competitive situations,
+providing enterprises with more comprehensive, scientific, and
+accurate decision-making support.
+Dummy Title
+The e-commerce platform CargoB2B and the operational
+system Cargoware can integrate processes and data with
+various third-party systems within the enterprise, achieving
+seamless connection with shipping agents, warehousing,
+consolidated transportation, customs declaration systems,
+etc.
+Dummy Title
+Personalized customization can be done based on different business
+scenarios and requirements. The BPM engine, billing engine, credit
+control engine, etc. support workflow audit engines, custom
+configuration node review conditions, and the system automatically
+reviews instead of manual verification, reducing human intervention
+and operations to achieve faster and more efficient business
+processing speed and efficiency.
+Dummy Title
+Achieve cross-commission business acceptance and operation, as well as the integration of
+business and finance in the order center. A standard format for unified customer information is
+used, and customer information within the group is centrally stored and managed, making it
+easier to track and maintain customer information.
+Business
+operations
+A wide range of business
+forms are covered
+Configurable automated processes
+Support centralized customer
+management for group branches
+Visualized data tracking
+3.2 Internally: Enhancement of business management and efficiency
+FMS (freight forwarding system), WMS (warehouse management
+system), TMS (transportation management system), CDS
+(customs management system), OMS (order management
+system), EDI center, OPEN API docking integration, etc. to
+achieve data sharing and interaction between different software,
+the need to integrate a variety of freight forwarding software to
+achieve seamless links and information transfer.
+Dummy Title
+Record customer transaction data, record different links of
+logistics cost data, logistics nodes, transport status, timeliness,
+can achieve resource sharing, collaborative development and
+interoperability to provide users with more convenient, fast and
+high-quality logistics services.
+Data Analysis
+Internet platform architecture, microservices, VUE package JAVA +
+MYSQL classic combination, server support load balancing scalable,
+database read/write separation, 30,000+ concurrent users assessment,
+core functional logic componentization, SSO single sign-on, WeChat
+applet, enterprise portal Portal, hardware device integration (handheld
+terminals, measurement devices), OCR recognition, online reporting
+editor, file management storage, algorithm and rule engine, ETL and
+data warehouse, application server load balancing, database read/write
+separation, automatic service scaling, distributed caching, etc. to
+provide more personalized, intimate and intelligent logistics services.
+Dummy Title
+Security encryption technology is used to encrypt the sensitive
+information of users for transmission and storage, permission
+mechanism to ensure that only authorized users can access relevant
+data and functions, regular backup of important data, and a perfect
+recovery mechanism to ensure the reliability and integrity of data to
+achieve the awareness and level of digital security.
+Dummy Title
+Software Integration Service Development
+Safety & Security
+3.3 Externally: Establishment of ecosystem
+01
+It can achieve functions such as business process automation, information
+sharing, and data analysis, thereby improving the efficiency and accuracy of
+enterprise business processing.
+02
+It can sort out and optimize the existing business and management processes,
+making them more adaptable to the requirements of digital, intelligent, and
+platform-based group management development.
+03
+It can timely obtain relevant business data from various subsidiaries and offices.
+Using the statistics and analysis provided by the system, it is easy to grasp the
+local and overall operating conditions and obtain the basis needed for business
+decision-making.
+04
+It can provide customers with functions such as cargo tracking, transportation
+status monitoring, and data analysis, improving logistics processing efficiency
+and accuracy, better managing and optimizing the supply chain, and reducing the
+ratio of labor costs.
+3.4 External: The Value of Enterprise Digital Platforms
+04
+C H A P T E R
+Cargoware
+Ecosystem
+Simplify Global Logistics
+4.1 Cargoware Ecosystem Services
+CargoWare 
+Business Operations Data Integration
+Management
+CW User
+A
+CW User
+C
+CW User
+B
+Data
+Services
+Industry
+deals
+Logistics
+Tools User
+Infusion
+Data and Business Closed Loop
+CW user A
+independent
+station
+CW user B
+independent
+station CW user C
+independent
+station
+Online
+Order
+Taking
+Online
+Promotion
+............
+Data
+Services
+CargoWare Platform
+Extension
+Empowerment
+Services
+Basic Enterprise IT Applications
+International Logistics Industry
+Information Service
+Building an enterprise private
+domain platform
+Personalized value-added
+services
+Agency
+Collaboration
+Visualization
+Member
+Management
+Self-service
+Platform
+Promotion
+Share
+WallTech Family
+CargoWare
+Private Domain Traffic
+Inner loop
+WallTech
+family
+Public Domain Traffic
+External Circulation
+CargoWare Eco-Brand
+Capacity Sharing & Customer Diversion
+4.2 Cargoware Ecosystem Services
+Independent
+Station
+Public domain to
+private domain infusion
+1000 + 2500000+ 50000 +
+30,000 + 15 + 40 +
+10,000 + 1000000 + 40 +
+30 +
+Number of users
+with WallTech
+accounts
+Number of annual
+standard containers
+operated on the
+platform
+Number of users on
+the platform
+Shipping line/airline
+direct online
+bookin
+Integration
+with third-party
+software systems
+Peak number of
+simultaneous
+online users
+and platforms
+g
+100% + 30 +
+Number of new
+users per year for
+three consecutive
+years
+Serving larg
+Countries or
+regions of Users
+Integration with
+national
+postal systems
+e
+cross-border
+e-commerce
+sellers
+Daily order
+processing volume
+Integrated
+international
+logistics carriers
+4.3 WallTech Data
+Updating.
+..
+WallTech
+Booking Agent
+Engineering/Project
+Logistics
+Dangerous
+chemicals
+Supply Chain
+Services
+LCL/FBA
+Import Customs
+Clearance
+Local Integrated
+Services
+Value Added
+Services Data Services Tools/Channel Services
+Sea-Rail Transport
+Ship's Agent
+Cloud
+Platform
+Advantage Air
+Freight
+Docked Shipping Division
+Cross-border e-commerce
+logistics service provider (3PL)
+Cross-border e-commerce
+platform
+Cross-border e-commerce
+logistics integrator (4PL)
+4.4 Cargoware Ecosystem
+Financial
+Services
+4.5 Customer Showcas
+2000 + customers
+e
+4.5 Well-Known Customers
+Founded in 1955, NyK Logistics is a
+global supply chain logistics
+company.
+P r o v i d e f r e i g h t f o r w a r d i n g ,
+warehousing, distribution services
+and supply chain management for
+sea and air freight. CargoWare is
+supporting its freight forwarding
+operations.
+Yusen logistics
+UBI LOGISTICS was founded in
+1991.The holding company is a listed
+company traded on the main board of
+the Singapore Stock Exchange.
+M a i n a p p l i c a t i o n m o d u l e s : s e a
+transportation, air transportation,
+multimodal transportation, project
+logistics, etc., from portal(CargoWare
+B2B) portal to internal business system
+(CargoWare) use the whole process.
+It is also a cross-border e-commerce
+system (Etower) partner.
+UBI LOGISTICS
+JCL is a wholly-owned subsidiary of JJ
+SHIPPING, a subsidiary of SASAC.It's a
+freight forwarding company owned by JJ
+SHIPPING.
+On the basis of integrating the original
+resources, JJ SHIPPING gathers the
+elites from all departments of JJ
+SHIPPING and absorbs the senior
+practitioners of SHIPPING and logistics
+to form an entity of freight forwarding,
+logistics and NVOCC. Its business not
+only covers JJ Shipping, but also exists
+other business scenarios.
+JJ SHIPPING- JCL
+4.5 Well-Known Customers
+eBay-OCL
+M a i n l y a i m e d a t t h e b u s i n e s s
+management and business execution
+requirements of Shanghai Anji Import
+and Export Logistics Division. Logistics
+service types mainly include: export by
+sea, import by sea, export by air,
+import by air, customs management,
+supply chain management, and so on.
+Anji-CEVA
+eBay-OCL is a joint venture between
+CITIC Industrial Fund and global e-
+commerce pioneer eBAY.
+Cooperate in freight forwarding system,
+also has system integration with
+AMASS, the largest LCL company in
+China.
+SINOTRANS&CSC is an international
+logistics industry company under China
+Merchants Bureau.
+Main application modules: full module of
+freight forwarding, logistics e-commerce
+p l a t f o r m , m a i n l y u s e d b y m a n y
+companies at home and abroad to
+realize the interaction of order data and
+documents, business and financial
+integration, etc.
+SINOTRANS&CSC
+4.5 Well-Known Customers
+China Post
+Seasky Group is a US line dealer, a
+cross-border e-commerce logistics
+overseas warehouse leader, and a
+designated logistics service provider for
+Amazon. Its freight forwarding system
+cooperation covers domestic and
+foreign companies.
+SEASKY
+China Post Group Co., Ltd. ranked 81st
+among Fortune Global 500 companies in
+2022 and 1st among global postal
+enterprises. WallTech fully supports
+China Post's international freight
+forwarding business. In addition to the
+baseline CargoWare system for freight
+forwarding operations at headquarters,
+domestic provincial, city, county and
+township branches, and overseas
+branches , CargoWare B2B (portal
+platform) is adopted as well.
+WallTech cross-border e-commerce
+collaboration system eTower has
+onboarded well-known customers such
+as: Maersk, Crane Worldwide, and
+National Posts: APG(Australia Post),
+Spring(PostNL), Purolator(Canadian
+Post), and DirectLink(PostNord) etc.
+Cross Border eCommerce
+Logistics Well-Known
+Customers
+:
+Thank you
+Dalian Road, Yangpu District, Shanghai
+Shenzhen Branch: Rooms B18-B19, 22nd Floor, Block A, Jinfengcheng Building,
+Email: e t o w e r m k t @ w a l l t e c h s y s t e m . c o m
+M o b i l e & W h a t s A p p : + 8 6 1 5 2 2 1 6 5 2 4 4 0
+Shanghai HQ: Room 2101, Building 9, Overseas Shanghai Sea New City, No. 970
+Luohu District, Shenzhen City, Guangdong Province.
+
